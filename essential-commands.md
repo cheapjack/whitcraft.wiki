@@ -1,16 +1,8 @@
 ##Essential Commands
 
-###Teleport
-    /tp-all - teleport everyone somewhere
-
 ###Anti-mob/entity control
 
     /clearlagg <check/clear/killmobs/clearall>
-
-###Warps 
-
-    /warplist
-    /setwarp
 
 ###Area
 
@@ -25,3 +17,17 @@ and to prevent `non-ops` to edit the area `museum`:
     /area flag museum edit true
 
 **ie** setting an edit flag to true turns the edit protect flag `on` 
+
+###Save
+Use `/save-off` to prevent level saving and `/save-on` to keep level saving on.
+*This does not appear to always work however and can't see where the status  
+
+###Teleport
+    /tp-all - teleport everyone somewhere
+
+###Warps 
+
+    /warplist
+    /setwarp
+
+
