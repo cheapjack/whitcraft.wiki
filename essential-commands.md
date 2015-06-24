@@ -28,6 +28,7 @@ Change the gamemode for a player
 ###Inventory
 
 Give players specific items (only in survival)
+
     /give <player> <item-code> [amount]
 
 
