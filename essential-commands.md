@@ -18,6 +18,24 @@ and to prevent `non-ops` to edit the area `museum`:
 
 **ie** setting an edit flag to true turns the edit protect flag `on` 
 
+###GameMode
+
+Change the gamemode for a player
+
+    /gamemode <creative/survival> <player> 
+
+
+###Inventory
+
+Give players specific items (only in survival)
+    /give <player> <item-code> [amount]
+
+
+###Plugins
+
+    /reload - reload all plugins in case of issues
+
+
 ###Save
 Use `/save-off` to prevent level saving and `/save-on` to keep level saving on.
 *This does not appear to always work however and can't see where the status  
