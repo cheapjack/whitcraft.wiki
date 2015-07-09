@@ -42,11 +42,15 @@ Use `/save-off` to prevent level saving and `/save-on` to keep level saving on.
 *This does not appear to always work however and can't see where the status  
 
 ###Teleport
-    /tp-all - teleport everyone somewhere
+
+    /tp-all <x> <y> <z> - teleport everyone somewhere
 
 ###Warps 
 
     /warplist
     /setwarp
 
+###Worlds 
+
+    /world <World name>
 
