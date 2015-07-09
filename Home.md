@@ -9,4 +9,5 @@ There are 2 worlds **world** and **artworld**
 If you want a more reflective considered experience of the Whitworth in Minecraft Pocket Edition then you can go to **artworld**, and actually make things and make the Whitworth better and more like the real thing.
 
 [[Essential commands|essential-commands]]
+
 [[Plugins|Plug-ins]]
