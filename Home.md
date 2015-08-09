@@ -11,3 +11,6 @@ If you want a more reflective considered experience of the Whitworth in Minecraf
 [[Essential commands|essential-commands]]
 
 [[Plugins|Plug-ins]]
+
+[[Administration|Administration]]
+
