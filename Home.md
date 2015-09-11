@@ -1,5 +1,7 @@
 ## Welcome to the whitcraft wiki!
 
+![whit1](https://cloud.githubusercontent.com/assets/128456/9811986/43a7816e-5872-11e5-86ca-acfaa4c2cbcb.png)
+
 ### Worlds
 
 There are 2 worlds **world** and **artworld**
