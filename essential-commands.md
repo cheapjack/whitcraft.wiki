@@ -1,5 +1,7 @@
 ##Essential Commands
 
+These are commands **only for players with `Op` level privileges**
+
 ###Anti-mob/entity control
 
     /clearlagg <check/clear/killmobs/clearall>
